@@ -65,8 +65,8 @@ background:radial-gradient(70% 70% at 50% 40%,#2a2e35,#0c0d10)}
 .ba:focus-within{outline:3px solid var(--red)}
 .tag{position:absolute;bottom:14px;font:700 .85rem var(--body);background:rgba(0,0,0,.6);color:#fff;padding:5px 12px;border-radius:99px}
 .ph{display:grid;gap:16px;margin-bottom:80px}@media(min-width:640px){.ph{grid-template-columns:1fr 1fr}}
-.ph figure{margin:0;aspect-ratio:4/5;border:2px dashed var(--line);border-radius:22px;background:var(--panel);display:grid;place-items:center;text-align:center;color:var(--mute);padding:24px;overflow:hidden}
-.ph img{width:100%;height:100%;object-fit:cover}
+.ph figure{margin:0;aspect-ratio:4/5;border:1px solid var(--line);border-radius:22px;background:var(--panel);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 /* process */
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
 @media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
@@ -110,7 +110,7 @@ footer{padding:28px 0;color:var(--mute);font-size:.9rem}
 <g style="opacity:var(--dirt)" fill="#3b2f24"><circle cx="150" cy="140" r="12"/><ellipse cx="300" cy="150" rx="26" ry="9"/><circle cx="410" cy="150" r="9"/><ellipse cx="500" cy="122" rx="18" ry="6"/><circle cx="240" cy="128" r="7"/></g>
 </symbol></defs></svg>
 
-<nav><div class="w"><a class="logo" href="#">ELITE<i>·</i>BIKERZONE</a><a class="btn" href="https://wa.me/6287780085060?text=Halo%20Elite%20BikerZone%2C%20saya%20mau%20reservasi" rel="noopener">Reservasi</a></div></nav>
+<nav><div class="w"><a class="logo" href="#">ELITE<i>·</i>BIKERZONE</a><a class="btn" href="https://wa.me/6287780085060?text=Halo%20Elite%20BikerZone%2C%20saya%20mau%20reservasi" target="_blank" rel="noopener">Reservasi</a></div></nav>
 
 <header class="hero">
 <div class="stage glossy" aria-hidden="true">
@@ -120,7 +120,7 @@ footer{padding:28px 0;color:var(--mute);font-size:.9rem}
 <div class="w">
 <h1>Biar motor<br>glowing.</h1>
 <p class="lead">Professional care for bike & helmet. Premium bikewash, detailing, paint correction, polishing, dan nano diamond & ceramic coating. Meruya, Jakarta Barat. Rating 5,0 dari 713 ulasan.</p>
-<div class="cta"><a class="btn" href="https://wa.me/6287780085060?text=Halo%20Elite%20BikerZone%2C%20saya%20mau%20reservasi" rel="noopener">Reservasi lewat WhatsApp</a><a class="btn o" href="#layanan">Lihat layanan</a></div><p style="color:var(--mute);font-size:.92rem;margin:16px 0 0">Reservasi hanya lewat WhatsApp, tidak lewat DM.</p>
+<div class="cta"><a class="btn" href="https://wa.me/6287780085060?text=Halo%20Elite%20BikerZone%2C%20saya%20mau%20reservasi" target="_blank" rel="noopener">Reservasi lewat WhatsApp</a><a class="btn o" href="#layanan">Lihat layanan</a></div><p style="color:var(--mute);font-size:.92rem;margin:16px 0 0">Reservasi hanya lewat WhatsApp, tidak lewat DM.</p>
 </div>
 </header>
 
@@ -131,14 +131,17 @@ footer{padding:28px 0;color:var(--mute);font-size:.9rem}
 <p class="sub">Tanya paket dan harga yang cocok untuk motor Anda lewat WhatsApp.</p>
 <div class="svc">
 <div class="card"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg><div><h3>Premium Bikewash</h3><p>Paket Diamond Wash dan Signature Wash (15 chemicals). Bersih sampai sela-sela.</p></div></div>
-<div class="card"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><h3>Detailing, Paint Correction &amp; Polishing</h3><p>Dikerjakan bertahap sampai cat terlihat rata, dalam, dan mengilap.</p></div></div>
-<div class="card"><svg viewBox="0 0 24 24"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><div><h3>Nano Diamond &amp; Ceramic Coating</h3><p>Elite Nano Ceramic Coating dipasang setelah deep cleaning, paint correction, dan polishing.</p></div></div>
+<div class="card"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><h3>Detailing, Paint Correction & Polishing</h3><p>Dikerjakan bertahap sampai cat terlihat rata, dalam, dan mengilap.</p></div></div>
+<div class="card"><svg viewBox="0 0 24 24"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><div><h3>Nano Diamond & Ceramic Coating</h3><p>Elite Nano Ceramic Coating dipasang setelah deep cleaning, paint correction, dan polishing.</p></div></div>
 <div class="card"><svg viewBox="0 0 24 24"><path d="M3 15a9 9 0 0 1 18 0v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M8 13h13"/></svg><div><h3>Helmet Care</h3><p>Pembersihan dan perawatan helm oleh tim yang sama.</p></div></div>
 </div></div></section>
 
 <section style="padding-top:0"><div class="w">
 <h2>Hasil kerja kami.</h2>
-<div class="ph"><figure><span>Tempat foto 1<br>(rasio 4:5)</span></figure><figure><span>Tempat foto 2<br>(rasio 4:5)</span></figure></div>
+<div class="ph">
+<figure><img src="https://raw.githubusercontent.com/zeekreasi/ELITE-BIKERZONE-MOTODETAILING/refs/heads/main/SaveClip.App_820204856_17956795341239242_7125928221486596420_n.jpg" alt="Hasil pengerjaan detailing motor di Elite BikerZone" loading="lazy" referrerpolicy="no-referrer"></figure>
+<figure><img src="https://raw.githubusercontent.com/zeekreasi/ELITE-BIKERZONE-MOTODETAILING/refs/heads/main/SaveClip.App_819684478_17956795248239242_1298421813096137372_n.jpg" alt="Hasil coating dan perawatan motor di Elite BikerZone" loading="lazy" referrerpolicy="no-referrer"></figure>
+</div>
 <h2>Beda sebelum dan sesudah.</h2>
 <p class="sub">Geser untuk melihat. Ini ilustrasi, bukan foto hasil kerja kami.</p>
 <div class="ba" id="ba">
@@ -171,12 +174,12 @@ footer{padding:28px 0;color:var(--mute);font-size:.9rem}
 <div><h2>Datang ke bengkel.</h2>
 <dl><dt>Alamat</dt><dd>Jl. Meruya Ilir Raya No.4B, RT.2/RW.3, Meruya Utara, Kembangan, Jakarta Barat 11620</dd>
 <dt>Jam buka</dt><dd>Tutup pukul 20.00</dd>
-<dt>Reservasi hanya lewat WhatsApp</dt><dd><a href="https://wa.me/6287780085060">0877 8008 5060</a>. Mohon tidak lewat DM Instagram.</dd>
-<dt>Instagram</dt><dd><a href="https://instagram.com/elitebikerzone" rel="noopener">@elitebikerzone</a></dd></dl></div>
-<div style="align-self:end"><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Elite+BikerZone+Motodetailing+Meruya+Ilir+Raya+Jakarta+Barat" rel="noopener">Buka di Google Maps</a></div>
+<dt>Reservasi hanya lewat WhatsApp</dt><dd><a href="https://wa.me/6287780085060" target="_blank" rel="noopener">0877 8008 5060</a>. Mohon tidak lewat DM Instagram.</dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/elitebikerzone" target="_blank" rel="noopener">@elitebikerzone</a></dd></dl></div>
+<div style="align-self:end"><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Elite+BikerZone+Motodetailing+Meruya+Ilir+Raya+Jakarta+Barat" target="_blank" rel="noopener">Buka di Google Maps</a></div>
 </div></section>
 
-<section class="final"><div class="w"><h2>Motor Anda layak glowing.</h2><a class="btn" href="https://wa.me/6287780085060?text=Halo%20Elite%20BikerZone%2C%20saya%20mau%20reservasi" rel="noopener">Reservasi sekarang</a></div></section>
+<section class="final"><div class="w"><h2>Motor Anda layak glowing.</h2><a class="btn" href="https://wa.me/6287780085060?text=Halo%20Elite%20BikerZone%2C%20saya%20mau%20reservasi" target="_blank" rel="noopener">Reservasi sekarang</a></div></section>
 <div class="w"><footer>© 2026 Elite BikerZone Motodetailing</footer></div>
 <script>
 var ba=document.getElementById('ba'),r=ba.querySelector('input');
